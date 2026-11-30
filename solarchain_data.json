@@ -1,0 +1,231 @@
+{
+    "listings": [
+        {
+            "id": 1,
+            "seller": "House A",
+            "energy": 8.0,
+            "price": 8.0
+        },
+        {
+            "id": 3,
+            "seller": "House D",
+            "energy": 17.0,
+            "price": 10.0
+        },
+        {
+            "id": 4,
+            "seller": "House B",
+            "energy": 13.0,
+            "price": 7.0
+        },
+        {
+            "id": 5,
+            "seller": "House B",
+            "energy": 15.0,
+            "price": 9.0
+        }
+    ],
+    "transactions": [
+        {
+            "Buyer": "House B",
+            "Seller": "House A",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 8.0,
+            "Total (\u20b9 demo credits)": 8.0,
+            "Time": "2026-11-19 17:55:23"
+        },
+        {
+            "Buyer": "House B",
+            "Seller": "House A",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 8.0,
+            "Total (\u20b9 demo credits)": 8.0,
+            "Time": "2026-11-19 17:55:28"
+        },
+        {
+            "Buyer": "House C",
+            "Seller": "House D",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 7.0,
+            "Total (\u20b9 demo credits)": 70,
+            "Time": "2026-11-19 17:59:06"
+        },
+        {
+            "Buyer": "House B",
+            "Seller": "House D",
+            "Energy (kWh)": 5.0,
+            "Price (\u20b9/kWh)": 7.0,
+            "Total (\u20b9 demo credits)": 35.0,
+            "Time": "2026-11-19 18:20:17"
+        },
+        {
+            "Buyer": "House A",
+            "Seller": "House D",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 10.0,
+            "Total (\u20b9 demo credits)": 10.0,
+            "Time": "2026-11-23 01:42:25"
+        },
+        {
+            "Buyer": "House A",
+            "Seller": "House D",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 10.0,
+            "Total (\u20b9 demo credits)": 10.0,
+            "Time": "2026-11-23 01:42:34"
+        },
+        {
+            "Buyer": "House A",
+            "Seller": "House B",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 7.0,
+            "Total (\u20b9 demo credits)": 7.0,
+            "Time": "2026-11-23 01:46:01"
+        },
+        {
+            "Buyer": "House A",
+            "Seller": "House D",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 10.0,
+            "Total (\u20b9 demo credits)": 10.0,
+            "Time": "2026-11-30 22:34:00"
+        },
+        {
+            "Buyer": "House A",
+            "Seller": "House B",
+            "Energy (kWh)": 1.0,
+            "Price (\u20b9/kWh)": 7.0,
+            "Total (\u20b9 demo credits)": 7.0,
+            "Time": "2026-11-30 22:34:04"
+        }
+    ],
+    "chain": [
+        {
+            "block_number": 1,
+            "time": "2026-11-19 17:55:23",
+            "transaction": {
+                "Buyer": "House B",
+                "Seller": "House A",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 8.0,
+                "Total (\u20b9 demo credits)": 800,
+                "Time": "2026-11-19 17:55:23"
+            },
+            "previous_hash": "0",
+            "hash": "926afb642847b055113e59e622a0389b6aa60f3b3ec2a2582d82c426f2f0678d"
+        },
+        {
+            "block_number": 2,
+            "time": "2026-11-19 17:55:28",
+            "transaction": {
+                "Buyer": "House B",
+                "Seller": "House A",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 8.0,
+                "Total (\u20b9 demo credits)": 8.0,
+                "Time": "2026-11-19 17:55:28"
+            },
+            "previous_hash": "926afb642847b055113e59e622a0389b6aa60f3b3ec2a2582d82c426f2f0678d",
+            "hash": "ce5b9457267de823fb0fe0283c710e339c49b1e9480b2511423cbe10ebf45cc4"
+        },
+        {
+            "block_number": 3,
+            "time": "2026-11-19 17:59:06",
+            "transaction": {
+                "Buyer": "House C",
+                "Seller": "House D",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 7.0,
+                "Total (\u20b9 demo credits)": 7.0,
+                "Time": "2026-11-19 17:59:06"
+            },
+            "previous_hash": "ce5b9457267de823fb0fe0283c710e339c49b1e9480b2511423cbe10ebf45cc4",
+            "hash": "12973e7ae7cbd3d35aa4b9f73c3b5d77ccf308764ba8509429161353889d4dbc"
+        },
+        {
+            "block_number": 4,
+            "time": "2026-11-19 18:20:17",
+            "transaction": {
+                "Buyer": "House B",
+                "Seller": "House D",
+                "Energy (kWh)": 5.0,
+                "Price (\u20b9/kWh)": 7.0,
+                "Total (\u20b9 demo credits)": 35.0,
+                "Time": "2026-11-19 18:20:17"
+            },
+            "previous_hash": "12973e7ae7cbd3d35aa4b9f73c3b5d77ccf308764ba8509429161353889d4dbc",
+            "hash": "04629a73bc6b2d3dbe10251b8be987fac205d3395bbdd51cac234cc4e4e4f4ed"
+        },
+        {
+            "block_number": 5,
+            "time": "2026-11-23 01:42:25",
+            "transaction": {
+                "Buyer": "House A",
+                "Seller": "House D",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 10.0,
+                "Total (\u20b9 demo credits)": 10.0,
+                "Time": "2026-11-23 01:42:25"
+            },
+            "previous_hash": "04629a73bc6b2d3dbe10251b8be987fac205d3395bbdd51cac234cc4e4e4f4ed",
+            "hash": "563fa02463cbb22e6a0c46a9b3e66aa2f87d88834ca65f9d4417dc721343427a"
+        },
+        {
+            "block_number": 6,
+            "time": "2026-11-23 01:42:34",
+            "transaction": {
+                "Buyer": "House A",
+                "Seller": "House D",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 10.0,
+                "Total (\u20b9 demo credits)": 10.0,
+                "Time": "2026-11-23 01:42:34"
+            },
+            "previous_hash": "563fa02463cbb22e6a0c46a9b3e66aa2f87d88834ca65f9d4417dc721343427a",
+            "hash": "be678bf8cd21a0d255dab2e26ef5b8e641b4abd8b507cae22572fb92d6a607b2"
+        },
+        {
+            "block_number": 7,
+            "time": "2026-11-23 01:46:01",
+            "transaction": {
+                "Buyer": "House A",
+                "Seller": "House B",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 7.0,
+                "Total (\u20b9 demo credits)": 70,
+                "Time": "2026-11-23 01:46:01"
+            },
+            "previous_hash": "be678bf8cd21a0d255dab2e26ef5b8e641b4abd8b507cae22572fb92d6a607b2",
+            "hash": "8b2bf1e4ce17ddad9d8f87ec08b27cd180b2db59a42eaef98730811e611d8a42"
+        },
+        {
+            "block_number": 8,
+            "time": "2026-11-30 22:34:00",
+            "transaction": {
+                "Buyer": "House A",
+                "Seller": "House D",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 10.0,
+                "Total (\u20b9 demo credits)": 10.0,
+                "Time": "2026-11-30 22:34:00"
+            },
+            "previous_hash": "8b2bf1e4ce17ddad9d8f87ec08b27cd180b2db59a42eaef98730811e611d8a42",
+            "hash": "b081aec2fe17bdbd316218f1d28da81c1d1f68c71aba1fd2a7f25ffdb458a1b1"
+        },
+        {
+            "block_number": 9,
+            "time": "2026-11-30 22:34:04",
+            "transaction": {
+                "Buyer": "House A",
+                "Seller": "House B",
+                "Energy (kWh)": 1.0,
+                "Price (\u20b9/kWh)": 7.0,
+                "Total (\u20b9 demo credits)": 7.0,
+                "Time": "2026-11-30 22:34:04"
+            },
+            "previous_hash": "b081aec2fe17bdbd316218f1d28da81c1d1f68c71aba1fd2a7f25ffdb458a1b1",
+            "hash": "983f567c8dea26a181fceb67d36bfc510a01a07375794b1dab19381955efb3a6"
+        }
+    ],
+    "next_id": 6
+}
